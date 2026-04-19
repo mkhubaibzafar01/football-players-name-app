@@ -1,0 +1,92 @@
+/* 1. Global Setup */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Inter:wght@400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #050505; /* ڈارک گراؤنڈ */
+    color: white;
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    padding-top: 40px; /* اوپر سے تھوڑی جگہ */
+}
+
+/* 2. Content Container (اب یہ باکس نہیں بلکہ صرف ایک ڈھانچہ ہے) */
+#content {
+    width: 90%;
+    max-width: 600px;
+    background: transparent; /* نیلا باکس ختم */
+    border: none;
+    box-shadow: none;
+}
+
+/* 3. Heading - یہ اب اوپر ہی رہے گی */
+/* 3. Heading - یہ اب ہمیشہ ٹاپ پر فکس رہے گی */
+h1{
+    color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+/* 4. Search Bar & Button Styling */
+#search-bar {
+    width: 100%;
+    padding: 18px;
+    background: #111827;
+    border: 1px solid #1e293b;
+    border-radius: 12px;
+    color: #60a5fa;
+    margin-bottom: 15px;
+    outline: none;
+}
+
+#btn {
+    width: 100%;
+    padding: 15px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 25px;
+}
+
+/* 5. Players List - صرف یہ حصہ اسکرول ہوگا */
+#players-list {
+    margin-top: 10px;
+    max-height: 60vh; /* لسٹ کی حد تاکہ اسکرین سے باہر نہ جائے */
+    overflow-y: auto;
+    padding-right: 10px;
+}
+
+#players-list p {
+    background: #111827;
+    padding: 15px 20px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    border-left: 4px solid #2563eb;
+    transition: 0.3s;
+}
+
+#players-list p:hover {
+    background: #1e293b;
+    transform: translateX(5px);
+}
+
+/* Scrollbar Style */
+#players-list::-webkit-scrollbar {
+    width: 6px;
+}
+#players-list::-webkit-scrollbar-thumb {
+    background: #2563eb;
+    border-radius: 10px;
+}
